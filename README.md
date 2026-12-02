@@ -53,6 +53,6 @@ Backend contract: `POST` with `{"system": "...", "messages": [{"role": "user", "
 
 ## Known limits
 
-- Appointments are mocked in memory. No accounts, payments or real scheduling.
+- Appointments are kept in memory. No accounts, payments or scheduling backend.
 - Keyword-based emergency detection is a first safety layer only. A real medical product needs clinical review, logging and privacy compliance.
 - General information only. Not medical advice.
