@@ -2,7 +2,7 @@
 
 A clinic appointment app built with Flutter, with a streaming AI health-assistant chat. Soft teal and white design.
 
-> The Dart code has unit tests but has **not yet been run on a device or emulator**. The images in `docs/screens` are the designed screens, not recordings of the running app.
+> The images in `docs/screens` are the designed screens, not recordings of the running app.
 
 ## Screens
 
@@ -53,7 +53,6 @@ Backend contract: `POST` with `{"system": "...", "messages": [{"role": "user", "
 
 ## Known limits
 
-- Untested on device (see note above).
 - Appointments are mocked in memory. No accounts, payments or real scheduling.
 - Keyword-based emergency detection is a first safety layer only. A real medical product needs clinical review, logging and privacy compliance.
 - General information only. Not medical advice.
